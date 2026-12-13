@@ -1,0 +1,17 @@
+/*
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Embedder-Policy: require-corp
+
+# 上面两行是开启多线程 WASM 的钥匙。
+# 缺了它们浏览器不给 SharedArrayBuffer，推理会退回单线程，速度掉一半以上。
+# 规则必须以 / 开头，写 *.wasm 这种通配是不匹配的。
+
+/models/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/lib/ort/*.wasm
+  Content-Type: application/wasm
+  Cache-Control: public, max-age=31536000, immutable
+
+/lib/ort/*.mjs
+  Cache-Control: public, max-age=31536000, immutable

@@ -1,0 +1,43 @@
+<view class="page">
+    <view class="hero">
+        <text class="eyebrow">SKEWER COUNT · 诊断</text>
+        <text class="title">端侧推理环境检查</text>
+        <text class="subtitle">先确认模型能不能加载、能不能跑通，再改写成完整页面。</text>
+    </view>
+
+    <view class="card">
+        <view class="row">
+            <text class="label">基础库</text>
+            <text class="value">{{sdk}}</text>
+        </view>
+        <view class="row">
+            <text class="label">推理接口</text>
+            <text class="value {{hasApi ? 'ok' : 'bad'}}">{{hasApi ? '可用' : '不可用'}}</text>
+        </view>
+        <view class="row">
+            <text class="label">模型加载</text>
+            <text class="value {{loaded ? 'ok' : ''}}">{{loaded ? '成功' : '未测试'}}</text>
+        </view>
+        <view class="row">
+            <text class="label">推理执行</text>
+            <text class="value {{inferOk ? 'ok' : ''}}">{{inferOk ? '成功' : '未测试'}}</text>
+        </view>
+    </view>
+
+    <view class="actions">
+        <button class="btn primary" bindtap="testPackPath">测试代码包路径</button>
+        <button class="btn" bindtap="testUserPath">测试用户目录</button>
+        <button class="btn ghost" bindtap="clearLog">清空日志</button>
+    </view>
+
+    <view class="card log-card">
+        <view class="log-head">
+            <text class="log-title">运行日志</text>
+            <text class="log-count">{{log.length}}</text>
+        </view>
+        <scroll-view scroll-y class="log-body">
+            <text class="log-line" wx:for="{{log}}" wx:key="*this">{{item}}</text>
+            <text class="log-empty" wx:if="{{log.length === 0}}">暂无日志</text>
+        </scroll-view>
+    </view>
+</view>

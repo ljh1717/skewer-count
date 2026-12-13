@@ -1,0 +1,67 @@
+# ===== 绝对不能提交 =====
+# Android 签名：泄露后任何人都能冒你的名发版
+android/keystore.properties
+android/*.jks
+*.jks
+*.keystore
+
+# ===== 数据集：原始照片太大，仓库放不下 =====
+# 保留 dataset_cap 的 9 张样本和全部真值表（这是项目的核心资产）
+dataset/
+eval_set/*
+!eval_set/gt.txt
+my_photos/
+photo50test/
+photo50testp/
+*.jpg
+*.jpeg
+*.png
+!dataset_cap/images/*.jpg
+!web/test/01.jpg
+!web/test/09.jpg
+
+# ===== 训练产物 =====
+runs/
+*.pt
+*.pth
+models/*.onnx
+
+# ===== 网页只保留跑起来必需的两个模型 =====
+web/models/*.onnx
+!web/models/best_1280.onnx
+!web/models/best_v5_2560.onnx
+
+# ===== 构建产物 =====
+**/build/
+**/.gradle/
+android/local.properties
+web/dist/
+node_modules/
+__pycache__/
+*.pyc
+
+# ===== 环境与临时 =====
+.venv/
+ortlib/
+lab_out/
+*.log
+.DS_Store
+Thumbs.db
+
+# Gradle 缓存（任意层级）
+.gradle/
+
+# Android 只用 1280 模型，其余 assets 不入库
+android/**/assets/best_960.onnx
+android/**/assets/*.jpg
+
+# ===== 实验中间文件：含原始相册文件名，不公开 =====
+pairs.json
+rel.json
+rel2.json
+rel3.json
+split_record.json
+tools/
+
+# ===== 小程序模型：12.7MB 超代码包限制，改走网络下载 =====
+miniprogram/models/

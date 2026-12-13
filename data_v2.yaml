@@ -1,0 +1,7 @@
+train:
+  - D:/yolo_test/dataset/train/images
+  - D:/yolo_test/training/images/train
+val: D:/yolo_test/dataset/valid/images
+
+nc: 1
+names: ['skewer']

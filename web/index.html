@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#FFFFFF">
+<title>数签子</title>
+<link rel="stylesheet" href="css/style.css?v=6">
+</head>
+<body>
+
+<div class="wrap">
+
+  <!-- 首屏 · 对应 activity_main.xml -->
+  <section id="homeView" class="view home">
+    <div class="homeTop">
+      <h1>数签子</h1>
+      <p class="homeSub">桶里插了多少根<br>拍一张就知道</p>
+    </div>
+
+    <div class="homeSpacer"></div>
+
+    <!-- 不加 isDisabled：模型还在下的时候也允许点，
+         先把相机开起来、先拍，拍完回来再等模型 -->
+    <label class="btnPrimary btnTall" id="lblCamera">
+      拍照开始数
+      <input type="file" id="inputCamera" accept="image/*" capture="environment" hidden>
+    </label>
+
+    <label class="btnOutline btnMed" id="lblGallery">
+      从相册选一张
+      <input type="file" id="inputGallery" accept="image/*" hidden>
+    </label>
+
+    <p class="homeTip" id="homeHint">签子端面朝上 · 从正上方拍</p>
+  </section>
+
+  <!-- 结果页 · 对应 activity_result.xml -->
+  <section id="resultView" class="view result" hidden>
+    <button class="backBtn" id="btnBack">
+      <span class="chev">‹</span>首页
+    </button>
+
+    <div class="countRow">
+      <span class="num" id="tvCount">--</span>
+      <span class="unit">根</span>
+    </div>
+
+    <p class="status" id="tvStatus">正在识别...</p>
+
+    <!-- 待确认提示条：识别完自动出现，告诉用户「这几个我拿不准」。
+         没有它，用户只能自己从 150 个点里找错的那个。 -->
+    <div class="reviewBar" id="reviewBar" hidden>
+      <div class="rvHead">
+        <span class="rvDot"></span>
+        <span class="rvText" id="rvText"></span>
+      </div>
+      <div class="rvRow" id="rvRow">
+        <button class="rvGo" id="btnReview">逐个看</button>
+        <button class="rvSkip" id="btnSkip">不用</button>
+      </div>
+      <div class="rvActs" id="rvActs" hidden>
+        <button class="rvKeep" id="btnKeep">是对的</button>
+        <button class="rvDrop" id="btnDrop">删掉这个</button>
+        <button class="rvQuit" id="btnQuit">退出</button>
+      </div>
+    </div>
+
+    <div class="toolbar" id="toolbar" hidden>
+      <label class="switchWrap">
+        <input type="checkbox" id="splitToggle">
+        <span class="swTrack"></span>
+        <span class="swText">加删分开</span>
+      </label>
+      <button class="miniBtn" id="btnUndo" disabled>撤销</button>
+    </div>
+
+    <div class="modeGroup" id="modeGroup" hidden>
+      <button class="modeBtn on" id="btnAdd">加</button>
+      <button class="modeBtn" id="btnDel">删</button>
+    </div>
+
+    <div class="canvasCard">
+      <canvas id="canvas"></canvas>
+      <div class="busy" id="busy" hidden>
+        <div class="spinner"></div>
+        <span>正在识别…</span>
+      </div>
+    </div>
+
+    <p class="tip" id="tvTip">拖白框的角或边中点改范围 · 松手自动重扫</p>
+
+    <div class="actions">
+      <button class="btnOutline" id="btnEdit">手动调整</button>
+      <button class="btnPrimary" id="btnAgain">再来一张</button>
+    </div>
+
+    <!-- 精准模式：1280 + 2560 两个模型取平均，全对率翻倍。
+         只适合「整齐一把、端面朝上」的拍法，所以放在这里让用户自己决定。 -->
+    <button class="btnGhost" id="btnPrecise" hidden>再算准一点</button>
+
+    <p class="meta" id="tvMeta"></p>
+  </section>
+
+  <!-- 结果页「再来一张」用的相机入口，直接开相机不回首屏 -->
+  <input type="file" id="inputCamera2" accept="image/*" capture="environment" hidden>
+
+</div>
+
+<script type="module" src="js/app.js?v=10"></script>
+</body>
+</html>

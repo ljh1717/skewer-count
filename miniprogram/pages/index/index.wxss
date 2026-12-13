@@ -1,0 +1,142 @@
+.page {
+    box-sizing: border-box;
+    min-height: 100vh;
+    padding: 40rpx 32rpx 64rpx;
+    background: #f5f7fa;
+}
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 28rpx;
+}
+
+.eyebrow {
+    color: #1769e0;
+    font-size: 22rpx;
+    font-weight: 600;
+    letter-spacing: 3rpx;
+}
+
+.title {
+    margin-top: 14rpx;
+    font-size: 44rpx;
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+.subtitle {
+    margin-top: 10rpx;
+    color: #646a73;
+    font-size: 26rpx;
+    line-height: 1.5;
+}
+
+.card {
+    box-sizing: border-box;
+    padding: 8rpx 32rpx;
+    border: 2rpx solid #e5e8eb;
+    border-radius: 24rpx;
+    background: #ffffff;
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 22rpx 0;
+    border-bottom: 2rpx solid #f0f1f2;
+}
+
+.row:last-child {
+    border-bottom: none;
+}
+
+.label {
+    color: #646a73;
+    font-size: 28rpx;
+}
+
+.value {
+    font-size: 28rpx;
+    font-weight: 600;
+}
+
+.value.ok {
+    color: #1a9c5b;
+}
+
+.value.bad {
+    color: #d93026;
+}
+
+.actions {
+    display: flex;
+    margin: 24rpx 0;
+    flex-direction: column;
+}
+
+.btn {
+    margin-bottom: 16rpx;
+    border: 2rpx solid #e5e8eb;
+    border-radius: 16rpx;
+    background: #ffffff;
+    color: #1f2329;
+    font-size: 30rpx;
+}
+
+.btn.primary {
+    border-color: #1769e0;
+    background: #1769e0;
+    color: #ffffff;
+}
+
+.btn.ghost {
+    border-color: transparent;
+    background: transparent;
+    color: #8a9099;
+    font-size: 26rpx;
+}
+
+.log-card {
+    padding: 24rpx 24rpx 8rpx;
+}
+
+.log-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 16rpx;
+}
+
+.log-title {
+    font-size: 28rpx;
+    font-weight: 600;
+}
+
+.log-count {
+    color: #8a9099;
+    font-size: 24rpx;
+}
+
+.log-body {
+    height: 640rpx;
+}
+
+.log-line {
+    display: block;
+    padding: 8rpx 0;
+    color: #2b3038;
+    font-family: Menlo, Consolas, monospace;
+    font-size: 22rpx;
+    line-height: 1.5;
+    word-break: break-all;
+}
+
+.log-empty {
+    display: block;
+    padding: 40rpx 0;
+    color: #8a9099;
+    font-size: 26rpx;
+    text-align: center;
+}

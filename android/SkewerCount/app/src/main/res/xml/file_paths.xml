@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- 拍照的临时文件放应用缓存目录，不污染用户相册 -->
+    <cache-path name="photos" path="." />
+</paths>

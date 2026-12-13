@@ -1,0 +1,78 @@
+{
+  "task": "手持竹签束端面计数",
+  "unit": "根",
+  "items": [
+    {
+      "index": 1,
+      "file": "01_050.jpg",
+      "count": 50,
+      "source": "0ec4e782d35cbead44082edeeb432fe1.jpg",
+      "bytes": 222403,
+      "md5": "015eae1a0837fc3bfbfdd29da9e31f08"
+    },
+    {
+      "index": 2,
+      "file": "02_050.jpg",
+      "count": 50,
+      "source": "fe9a41d1d998b3c770865412a5515a70.jpg",
+      "bytes": 211070,
+      "md5": "2260ba28a5b7faa5cece96518fdfbcc8"
+    },
+    {
+      "index": 3,
+      "file": "03_100.jpg",
+      "count": 100,
+      "source": "7ab1f806880b44a6277254dea4022e5e.jpg",
+      "bytes": 263422,
+      "md5": "65ba0a80303d6bfe091ed6b5866be22d"
+    },
+    {
+      "index": 4,
+      "file": "04_100.jpg",
+      "count": 100,
+      "source": "e57f775e4c0741dedeb41060a15ab335.jpg",
+      "bytes": 253384,
+      "md5": "eddea3647b91dc5db35f8f32b17bc956"
+    },
+    {
+      "index": 5,
+      "file": "05_100.jpg",
+      "count": 100,
+      "source": "25711f11f1a8822c7ce1e69c51afb533.jpg",
+      "bytes": 271282,
+      "md5": "463dcb649908754eaded0b1ac731054a"
+    },
+    {
+      "index": 6,
+      "file": "06_150.jpg",
+      "count": 150,
+      "source": "e14c190502959d80f8da4fb522018ada.jpg",
+      "bytes": 287194,
+      "md5": "74d7acb32fac1791dcaabed6caa60657"
+    },
+    {
+      "index": 7,
+      "file": "07_150.jpg",
+      "count": 150,
+      "source": "abf391209ef10436f31e3cfe7b041464.jpg",
+      "bytes": 339557,
+      "md5": "a315de56284b994e7468f449e0f2befe"
+    },
+    {
+      "index": 8,
+      "file": "08_150.jpg",
+      "count": 150,
+      "source": "7f61bddb5b6cc61ce2e13c7b3b9dd4dc.jpg",
+      "bytes": 390669,
+      "md5": "20ea31a54bab39a9fbb8c74d344048b3"
+    },
+    {
+      "index": 9,
+      "file": "09_150.jpg",
+      "count": 150,
+      "source": "e1acae187b3f7f5592137524c0874fee.jpg",
+      "bytes": 324199,
+      "md5": "7a1de973a17e93c0761ebb77765803e8"
+    }
+  ]
+}

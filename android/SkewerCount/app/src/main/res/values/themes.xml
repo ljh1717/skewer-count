@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SkewerCount" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="colorPrimary">#2C2C2A</item>
+        <item name="colorAccent">#D85A30</item>
+    </style>
+</resources>
