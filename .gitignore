@@ -65,3 +65,6 @@ tools/
 
 # ===== 小程序模型：12.7MB 超代码包限制，改走网络下载 =====
 miniprogram/models/
+
+# 开发者工具生成的本地私有配置
+miniprogram/project.private.config.json

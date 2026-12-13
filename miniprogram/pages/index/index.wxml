@@ -25,8 +25,9 @@
     </view>
 
     <view class="actions">
-        <button class="btn primary" bindtap="testPackPath">测试代码包路径</button>
-        <button class="btn" bindtap="testUserPath">测试用户目录</button>
+        <button class="btn primary" bindtap="testDownload" loading="{{downloading}}" disabled="{{downloading}}">
+            {{downloading ? '处理中…' : '下载模型并测试推理'}}
+        </button>
         <button class="btn ghost" bindtap="clearLog">清空日志</button>
     </view>
 
